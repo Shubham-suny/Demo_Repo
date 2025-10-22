@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-22T11:09:09 IST" name="ParaBank Automation Suite" finished-at="2025-10-22T11:10:33 IST" duration-ms="84066">
+    <groups>
+    </groups>
+    <test started-at="2025-10-22T11:09:09 IST" name="Register and Login Test" finished-at="2025-10-22T11:10:33 IST" duration-ms="84066">
+      <class name="com.parabank.qa.testcases.RegisterLoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.qa.testcases.RegisterLoginTest@790da477]" started-at="2025-10-22T11:09:10 IST" name="setUp" finished-at="2025-10-22T11:09:41 IST" duration-ms="30341" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testUserRegistration()[pri:1, instance:com.parabank.qa.testcases.RegisterLoginTest@790da477]" started-at="2025-10-22T11:09:41 IST" name="testUserRegistration" finished-at="2025-10-22T11:09:44 IST" duration-ms="3449" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserRegistration -->
+        <test-method signature="testLoginWithNewUser()[pri:2, instance:com.parabank.qa.testcases.RegisterLoginTest@790da477]" started-at="2025-10-22T11:10:13 IST" name="testLoginWithNewUser" finished-at="2025-10-22T11:10:18 IST" depends-on-methods="com.parabank.qa.testcases.RegisterLoginTest.testUserRegistration" duration-ms="5012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithNewUser -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.parabank.qa.testcases.RegisterLoginTest@790da477]" started-at="2025-10-22T11:10:18 IST" name="tearDown" finished-at="2025-10-22T11:10:19 IST" duration-ms="556" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.qa.testcases.RegisterLoginTest -->
+      <class name="com.parabank.qa.testcases.OpenNewAccountTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.qa.testcases.OpenNewAccountTest@15888343]" started-at="2025-10-22T11:10:19 IST" name="setUp" finished-at="2025-10-22T11:10:28 IST" duration-ms="9032" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyAccountOpening()[pri:0, instance:com.parabank.qa.testcases.OpenNewAccountTest@15888343]" started-at="2025-10-22T11:10:28 IST" name="verifyAccountOpening" finished-at="2025-10-22T11:10:32 IST" duration-ms="4286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAccountOpening -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.parabank.qa.testcases.OpenNewAccountTest@15888343]" started-at="2025-10-22T11:10:32 IST" name="tearDown" finished-at="2025-10-22T11:10:33 IST" duration-ms="648" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.qa.testcases.OpenNewAccountTest -->
+    </test> <!-- Register and Login Test -->
+  </suite> <!-- ParaBank Automation Suite -->
+</testng-results>

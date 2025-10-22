@@ -1,0 +1,1 @@
+{"uuid":"dfd117f0-97d1-47aa-a61d-8751c8b5f889","name":"com.parabank.qa.testcases.OpenNewAccountTest","children":["c3ffbb58-8886-4811-b242-a7fb8fbbeb50"],"befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1760632640614,"stop":1760632646941}],"afters":[],"start":1760632625426,"stop":1760632647814}

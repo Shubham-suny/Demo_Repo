@@ -1,0 +1,11 @@
+com\parabank\qa\base\TestBase.class
+com\qa\extentReportListener\ExtentReportListener.class
+com\parabank\qa\pages\AdminPage.class
+com\parabank\qa\pages\AccountsOverviewPage.class
+com\parabank\qa\pages\HomePage.class
+com\parabank\qa\pages\TransferFundsPage.class
+com\parabank\qa\pages\OpenNewAccount.class
+com\parabank\qa\pages\LoginPage.class
+com\parabank\qa\pages\RegisterPage.class
+com\parabank\qa\util\TestUtil.class
+com\qa\AllureReportListener\AllureListener.class

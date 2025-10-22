@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3276","testUserRegistration","ParaBank Automation Suite","2025-10-18","passed","2025-10-18","com.parabank.qa.testcases.RegisterLoginTest","Register and Login Test","com.parabank.qa.testcases.RegisterLoginTest","testUserRegistration"
+"","3439","testLoginWithNewUser","ParaBank Automation Suite","2025-10-18","passed","2025-10-18","com.parabank.qa.testcases.RegisterLoginTest","Register and Login Test","com.parabank.qa.testcases.RegisterLoginTest","testLoginWithNewUser"
+"","159","verifyAccountOpening","ParaBank Automation Suite","2025-10-18","broken","2025-10-18","com.parabank.qa.testcases.OpenNewAccountTest","Register and Login Test","com.parabank.qa.testcases.OpenNewAccountTest","verifyAccountOpening"
